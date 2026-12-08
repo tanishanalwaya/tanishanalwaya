@@ -31,6 +31,18 @@
 - **Tools:** VS Code, GitHub, Google Workspace, MS Office, Windows
 - **Strengths:** Attention to detail, Documentation, Communication, Teamwork, Hindi & English
 
+## 📜 Certifications
+
+| Certificate | Issued by |
+| --- | --- |
+| Ethical Hacker | Cisco Networking Academy |
+| Introduction to Cybersecurity Tools & Cyberattacks | IBM (Coursera) |
+| Penetration Testing and Ethical Hacking | LinkedIn Learning |
+| Introduction to Career Skills in Data Analytics | LinkedIn Learning |
+| AI Tools & ChatGPT Workshop | be10X |
+
+**Events:** CTF hackathon (CyberCure, Jaipur National University) · Pixels & Prompts 2025 (Google Student Ambassador event)
+
 ## 🚀 Projects
 
 | Project | Stack | About |
