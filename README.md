@@ -35,6 +35,7 @@
 
 | Project | Stack | About |
 | --- | --- | --- |
+| [API Sentinel](https://github.com/Lokeshrao12/api-sentinel) | Python · FastAPI · SQLite · Docker | **Group project (team of 5).** Runtime API security platform that detects BOLA/IDOR and undocumented (shadow) APIs. |
 | [SOC Copilot+](https://github.com/tanishanalwaya/SOC-Copilot-Plus) | Python · MITRE ATT&CK · Log analysis | Early-version security log investigator. Flags SSH brute force, risky sudo commands and web attacks, then writes an incident report. Built with AI assistance. |
 | [Advent of Cyber 2026](https://github.com/tanishanalwaya/advent-of-cyber-2026) | Windows · Linux · OSINT · Web | Spoiler-free write-ups of TryHackMe rooms, covering accounts, passwords, phishing, Linux, OSINT, AI and web basics. |
 | [Hospital Management System](https://github.com/tanishanalwaya/hospital-management-system) | Python · MySQL | Academic project to store, search and update patient and doctor records. |
