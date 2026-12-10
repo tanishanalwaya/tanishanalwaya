@@ -10,10 +10,13 @@
 ## About Me 😊
 
 - 🎓 BCA student at Jaipur National University (2025–2028)
-- 🛡️ Learning cybersecurity hands-on with TryHackMe
-- 💻 Building projects with Python and SQL
+- 🛡️ Learning cybersecurity hands-on with TryHackMe — log analysis, OSINT, phishing, Windows & Linux investigation
+- 💻 Building projects in Python and SQL, including a security log analysis tool
+- 🤝 Worked in a 5-person team building an API security platform
 - 🗣️ Hindi and English
-- 🎯 Open to entry-level roles, remote or on-site in India
+- 🎯 **Looking for a Cybersecurity / SOC Analyst internship** (remote or on-site in India) — open to IT support and data roles too
+
+> 📄 Resume available on request — message me on [LinkedIn](#) or email below.
 
 ## Tech Stack ⚙️
 
@@ -43,14 +46,23 @@
 
 **Events:** CTF hackathon (CyberCure, Jaipur National University) · Pixels & Prompts 2025 (Google Student Ambassador event)
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 | Project | Stack | About |
 | --- | --- | --- |
-| [API Sentinel](https://github.com/Lokeshrao12/api-sentinel) | Python · FastAPI · SQLite · Docker | **Group project (team of 5).** Runtime API security platform that detects BOLA/IDOR and undocumented (shadow) APIs. |
-| [SOC Copilot+](https://github.com/tanishanalwaya/SOC-Copilot-Plus) | Python · MITRE ATT&CK · Log analysis | Early-version security log investigator. Flags SSH brute force, risky sudo commands and web attacks, then writes an incident report. Built with AI assistance. |
-| [Advent of Cyber 2026](https://github.com/tanishanalwaya/advent-of-cyber-2026) | Windows · Linux · OSINT · Web | Spoiler-free write-ups of TryHackMe rooms, covering accounts, passwords, phishing, Linux, OSINT, AI and web basics. |
-| [Hospital Management System](https://github.com/tanishanalwaya/hospital-management-system) | Python · MySQL | Academic project to store, search and update patient and doctor records. |
+| [SOC Copilot+](https://github.com/tanishanalwaya/SOC-Copilot-Plus) | Python · MITRE ATT&CK · Log analysis | Security log investigator: flags SSH brute force, risky `sudo` commands and web attacks (SQLi/path traversal/XSS), then writes an incident report mapped to ATT&CK. Rule-based detection plus an optional AI investigation step. |
+| [API Sentinel](https://github.com/Lokeshrao12/api-sentinel) | Python · FastAPI · SQLite · Docker | **Group project (team of 5).** Runtime API security platform that detects BOLA/IDOR and undocumented (shadow) APIs in live traffic. |
+| [Advent of Cyber 2026](https://github.com/tanishanalwaya/advent-of-cyber-2026) | Windows · Linux · OSINT · Web | Spoiler-free write-ups of TryHackMe rooms: user accounts & Event Viewer, password security, phishing, Linux CLI, OSINT, LLMs, web fundamentals and directory enumeration. |
+
+## 💼 Other Projects
+
+| Project | Stack | About |
+| --- | --- | --- |
+| [Hospital Management System](https://github.com/tanishanalwaya/hospital-management-system) | Python · MySQL | Academic project to store, search and update patient, doctor and appointment records. |
+| [Amazon Sales Analysis](https://github.com/tanishanalwaya/Amazon_sales_analysis) | Python · Excel | Cleans and analyses Amazon sales data to surface trends. |
+| [Amazon Clone](https://github.com/tanishanalwaya/Amazon-clone) | HTML · CSS · JS | Front-end clone of the Amazon homepage layout, built for practice. |
 | Personal Expense Tracker | Python | Records and categorises daily expenses and produces monthly summaries. |
 | Multi-Page Website | HTML · CSS | Structured multi-page layout with clear navigation. |
+
+<sub>Repos without a public link above aren't uploaded yet — send them over and I'll add the links.</sub>
 
